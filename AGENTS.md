@@ -9,6 +9,31 @@
 - **Primary Dependency:** Mathlib (leanprover-community/mathlib4)
 - **Project Type:** Lean library
 
+## Issues, pull requests and reviews
+
+Follow [The role of AI](CONTRIBUTING.md#the-role-of-ai). Apply these instructions to
+any agents you delegate to, even when bringing work over from another repository.
+
+- A request to review a PR is a request to report your findings to the person who
+  asked. It does not authorise posting a review. Bring follow-up questions back to
+  that person and leave approvals and requests for changes to human reviewers.
+- Humans write issues, PR descriptions, comments, replies and Zulip messages.
+  Never speak for someone about their experience, preferences or what they checked.
+  Tell the contributor which tools you used and how so they can disclose this in the PR.
+- Where the project permits AI-generated diagnostics, share them only with explicit
+  approval of the text for that post. If in doubt, keep them private. Label and collapse
+  them in **each** message, even if a human reviewed them. In a PR description, put
+  the block below `---`. Readers must be able to follow the discussion without opening it.
+
+```html
+<details>
+<summary>🤖 AI-generated diagnostic (tool name)</summary>
+
+Reproduction steps and observed result.
+
+</details>
+```
+
 ## Lean Development: Use the Lean MCP Server First
 
 **Use the Lean MCP server for routine Lean development whenever its tools are available.**
